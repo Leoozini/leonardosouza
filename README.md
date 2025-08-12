@@ -1,4 +1,4 @@
-## Oiii eu sou a Leonardo SOuza — explorando o mundo de dados, economia e tecnologia!
+## Oiii eu sou a Leonardo Souza — explorando o mundo de dados, economia e tecnologia!
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Leoozini&show_icons=true&theme=radical" alt="GitHub Stats" />
